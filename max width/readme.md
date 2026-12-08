@@ -8,6 +8,8 @@ The main purpose of this project is to learn how to make a website responsive fo
 
 Using CSS media queries, the website layout and styling can be adjusted according to the screen width.
 
+## video link : https://drive.google.com/file/d/1mJobmpxRF6iewoCqS28rQ4R8rAJik7eq/view?usp=sharing
+
 ## 🚀 Live Demo
 
 🔗 **Live Website:** https://media-queries-max-width-project.vercel.app/
