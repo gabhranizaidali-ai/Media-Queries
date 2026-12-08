@@ -8,6 +8,8 @@ The main purpose of this project is to learn how to create responsive website la
 
 Using CSS media queries, different styles can be applied based on the minimum screen width.
 
+## video link : https://drive.google.com/file/d/1EcbFD-a6Fg8LviHpOeCAqGekM75C41hv/view?usp=sharing
+
 ## 🚀 Live Demo
 
 🔗 **Live Website:** https://media-queries-min-width-projec.vercel.app/
